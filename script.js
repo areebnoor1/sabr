@@ -34,7 +34,7 @@ function createFloatingCrescents() {
     const crescentContainer = document.querySelector('.crescent-container');
     
     // Create additional random crescents
-    for (let i = 0; i < 12; i++) {
+    for (let i = 0; i < 50; i++) {
         const crescent = document.createElement('div');
         crescent.className = 'crescent';
         crescent.style.left = Math.random() * 100 + '%';
